@@ -1,0 +1,298 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;1,100;1,200;1,300;1,400&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;1,100;1,200;1,300;1,400&family=Bellefair&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;1,100;1,200;1,300;1,400&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;1,100;1,200;1,300&family=Bellefair&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+  }
+  *,
+  *:before,
+  *:after {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+  :focus,
+  :active {
+    outline: none;
+  }
+  a:focus,
+  a:active {
+    outline: none;
+  }
+  nav,
+  footer,
+  header,
+  aside {
+    display: block;
+  }
+  html,
+  body {
+    height: 100%;
+    width: 100%;
+    font-size: 100%;
+    line-height: 1;
+    font-size: 14px;
+    -ms-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+  }
+  input,
+  button,
+  textarea {
+    font-family: inherit;
+  }
+  input::-ms-clear {
+    display: none;
+  }
+  button {
+    cursor: pointer;
+  }
+  button::-moz-focus-inner {
+    padding: 0;
+    border: 0;
+  }
+  a,
+  a:visited {
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: none;
+  }
+  ul li {
+    list-style: none;
+  }
+  img {
+    vertical-align: top;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+.wrapper-four{
+    background-image:url(../Images/Bitmap\ \(2\).jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position:100% 100%;
+    height: 700px;
+}
+.container {
+    max-width: 1110px;
+    margin: 0 auto;
+  } 
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 39px;
+  }
+  .nav-bg {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(40.7742px);
+    padding: 10px 25px 20px 25px;
+    /* color: #fff; */
+  }
+  a {
+    text-decoration: none;
+    color: #ffffff;
+    letter-spacing: 2.7px;
+    text-transform: uppercase;
+  }
+  ul {
+    display: flex;
+    gap: 39px;
+    font-family: Barlow Condensed;
+    opacity: 0.7;
+ }
+  ul li {
+    list-style: none;
+    margin-top: 15px;
+  }
+  ul li a.active {
+    position: relative;
+  }
+  ul li a.active::before {
+    content:"";
+    position:absolute;
+    width:100%;
+    height:3px;
+    background:#fff;
+    bottom:-18px;
+    left: 0;
+    animation-name: line;
+    animation-duration:.2s;
+  }
+  @keyframes line {
+    0% {
+        bottom: -10px;
+    }
+    50% {
+        bottom: -14px;
+    }
+    100% {
+        bottom: -18px;
+    }
+  }
+
+  /* space-page */
+
+  .space-page {
+    display: flex;
+    justify-content: space-around;
+  }
+  .space-left span {
+    opacity: 0.3;
+  }
+  .space-left h3 {
+    font-family: 'Barlow Condensed';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 34px;
+    margin-top: 60px;
+    /* identical to box height */
+
+    letter-spacing: 4.725px;
+    color: #ffffff;
+  }
+  .circle-text-page {
+    display: flex;
+  }
+  .circle-text-page .circle {
+    gap: 40px;
+  }
+  .active-circle {
+    /* background-color: #ffffff; */
+    color: #000;
+    margin-top: 30px;
+  }
+  .circle-text-page .circle p {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: transparent;
+    border: 1px solid #fff;
+    color: #ffffff;
+    font-family: 'Bellefair';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 37px;
+    /* identical to box height */
+    letter-spacing: 2px;
+    margin-top: 20px;
+  }
+  .circle-text-page .circle p:nth-child(1) {
+    margin-top: 102px;
+  }
+   .txt {
+    margin-left: 70px;
+   }
+  .txt h5 {
+    font-family: 'Barlow Condensed';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    letter-spacing: 2.7px;
+    color:  #D0D6F9;
+    margin-top: 100px;
+  }
+  .txt h4 {
+    font-family: 'Bellefair';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 56px;
+    line-height: 64px;
+    color: #ffffff;
+  }
+  .txt p {
+    font-family: 'Barlow';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 32px;
+    color:  #D0D6F9;
+    opacity: 0.7;
+  }
+  .space-right_img img {
+    width: 452px;
+    height: 452px;
+    margin-top: 54px;
+  }
+
+  /* TABLET MEDIA RESPONSIVE */
+
+  @media screen and (max-width:768px) {
+    .container {
+      max-width: 644px;
+      margin: 0 auto;
+    }
+    .wrapper-four {
+      height: 1304px;
+    }
+     .space-page {
+      display:flex;
+      flex-direction:column-reverse;
+     }
+     .space-right_img img {
+        width: 640px;
+        border-radius: 10px;
+     }
+     .circle-text-page {
+      display: block;
+     }
+     .circle {
+      display:flex;
+      justify-content: center;
+      align-items: center;
+     }
+     .circle-text-page .circle p:nth-child(1) {
+      margin-top: 26px;
+     }
+     /* .txt {
+      text-align: center;
+     } */
+     .txt h5 {
+      font-family: 'Barlow Condensed';
+      font-style: normal;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 19px;
+      letter-spacing: 2.7px;
+      text-align: center;
+      margin-left: -60px;
+     }
+     .txt h4 {
+      font-family: 'Bellefair';
+      font-style: normal;
+      font-weight: 400;
+      font-size: 40px;
+      line-height: 46px;
+      /* identical to box height */
+      text-align: center;
+
+      text-align: center;
+      text-transform: uppercase;
+      margin-top: 10px;
+      margin-left:-60px;
+     }
+     .txt p {
+      margin-left: -60px;
+      text-align: center;
+      margin-top: 10px;
+     }
+
+  }
